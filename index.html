@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="petalreach-solo" content="1"><meta name="description" content="A 3D fantasy adventure that runs in your browser">
+<title>Petalreach</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><g fill='%23ff8fb0'><circle cx='16' cy='8' r='6'/><circle cx='24' cy='14' r='6'/><circle cx='21' cy='23' r='6'/><circle cx='11' cy='23' r='6'/><circle cx='8' cy='14' r='6'/></g><circle cx='16' cy='16' r='4.5' fill='%23ffe08a'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three/three.module.js","three/addons/":"./three/addons/","/shared/":"./shared/"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="hud" hidden></div>
+<main id="title">
+  <div class="logo"><h1>Petalreach</h1><p>Ten lands, one long road</p></div>
+  <section id="gate" class="plank"></section>
+</main>
+<div id="load" hidden><div><small>Travelling to</small><h2></h2><p></p><div class="bar"><i></i></div><p class="tipline"></p></div></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
